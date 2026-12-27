@@ -14,13 +14,13 @@ Database
 
 
 
-\## Collection
+ Collection
 
 `students`
 
 
 
-\## Operations Performed
+ Operations Performed
 
 1\. Inserted five student records using `insertMany()`.
 
