@@ -1,14 +1,14 @@
-\# Experiment 08 – MongoDB CRUD Operations
+ Experiment 08 – MongoDB CRUD Operations
 
 
 
-\## Aim
+ Aim
 
 To perform CRUD operations using MongoDB Shell (mongosh).
 
 
 
-\## Database
+Database
 
 `studentDB`
 
@@ -36,13 +36,13 @@ To perform CRUD operations using MongoDB Shell (mongosh).
 
 
 
-\## Result
+ Result
 
 Successfully performed MongoDB CRUD operations using mongosh.
 
 
 
-\## Screenshots
+ Screenshots
 
 Six execution screenshots are included in this folder.
 
